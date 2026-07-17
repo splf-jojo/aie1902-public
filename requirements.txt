@@ -1,0 +1,11 @@
+matplotlib
+numpy
+openai
+Pillow
+python-dotenv
+reportlab
+requests
+scipy
+tabulate
+torch
+transformers

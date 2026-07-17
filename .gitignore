@@ -1,0 +1,61 @@
+# Local credentials and environment configuration
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Session and cookie material
+cookies/
+cookies.txt
+*cookie*.txt
+*cookie*.json
+*Cookie*.txt
+*Cookie*.json
+*COOKIE*.txt
+*COOKIE*.json
+*.session
+
+# Private source data and generated research artifacts
+private_data/
+dataset*.json
+photos/
+graphing/
+features/photo_scores.json
+features/plots/
+statistics/advanced_stats/
+*_comments.csv
+*_comments.xlsx
+Final_Report.*
+conclusion.md
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Python environments, caches, and local tooling
+venv/
+.venv/
+env/
+ENV/
+.tmpenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
